@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Code_Error — Websites, PPTs & Digital Projects</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Mobile Browser Dark-Mode Inversion Fix -->
+  <div style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; background-color: #050505; z-index: -999; pointer-events: none;"></div>
+
+  <!-- WebGL Canvas for 3D Background & Animations -->
+  <canvas id="webgl-canvas"></canvas>
+
+  <!-- Global Progress Bar -->
+  <div class="scroll-progress"></div>
+
+  <!-- Ambient Grid Overlay (subtle background tech grids) -->
+  <div class="ambient-grid"></div>
+
+  <!-- Floating Action Buttons (Socials) -->
+  <div class="side-fab left">
+    <a class="fab-btn whatsapp" href="https://wa.me/919962465340?text=Hi%2C%20I%27d%20like%20to%20start%20a%20project" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <span class="fab-tooltip">Chat on WhatsApp</span>
+      <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16.001 2.667c-7.363 0-13.334 5.97-13.334 13.333 0 2.352.615 4.646 1.784 6.665L2.667 29.333l6.822-1.79a13.27 13.27 0 0 0 6.512 1.706h.006c7.362 0 13.333-5.97 13.333-13.333 0-3.56-1.386-6.909-3.903-9.427a13.246 13.246 0 0 0-9.436-3.822zm0 24.4h-.005a11.05 11.05 0 0 1-5.634-1.543l-.404-.24-4.05 1.062 1.082-3.947-.264-.406a11.06 11.06 0 0 1-1.696-5.933c0-6.114 4.976-11.09 11.093-11.09 2.963 0 5.75 1.155 7.844 3.252a11.02 11.02 0 0 1 3.246 7.845c-.003 6.114-4.979 11.09-11.212 11.09zm6.083-8.304c-.333-.167-1.973-.973-2.279-1.084-.306-.111-.529-.167-.751.167-.222.333-.862 1.084-1.057 1.306-.194.222-.389.25-.722.083-.333-.167-1.406-.518-2.678-1.652-.99-.883-1.659-1.974-1.853-2.307-.194-.333-.021-.513.146-.679.15-.15.333-.389.5-.583.167-.194.222-.333.333-.556.111-.222.056-.417-.028-.583-.083-.167-.751-1.81-1.029-2.479-.271-.65-.546-.562-.751-.573l-.64-.011c-.222 0-.583.083-.889.417-.306.333-1.167 1.14-1.167 2.78 0 1.641 1.194 3.226 1.361 3.448.167.222 2.351 3.59 5.696 5.035.796.344 1.417.549 1.901.703.799.254 1.526.218 2.101.132.641-.096 1.973-.807 2.251-1.586.278-.779.278-1.446.194-1.586-.083-.14-.306-.222-.639-.389z"/></svg>
+    </a>
+  </div>
+  
+  <div class="side-fab right">
+    <a class="fab-btn gmail" href="https://mail.google.com/mail/?view=cm&fs=1&to=themasscoder@gmail.com&su=Project%20Inquiry&body=Hi%20Code_Error%2C%0A%0AI%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener" aria-label="Email us on Gmail">
+      <span class="fab-tooltip">Email us</span>
+      <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M4 6.667h24c.92 0 1.667.746 1.667 1.666v15.334c0 .92-.746 1.666-1.667 1.666H4c-.92 0-1.667-.746-1.667-1.666V8.333c0-.92.747-1.666 1.667-1.666zm14 11.02 11.196-8.354c-.087-.08-.183-.146-.29-.196L18 16.593 3.094 9.137a1.63 1.63 0 0 0-.28.19L14 17.687a3.334 3.334 0 0 0 4 0z"/></svg>
+    </a>
+  </div>
+
+  <!-- Navigation Header -->
+  <header>
+    <nav>
+      <a href="#" class="logo">
+        <div class="logo-mark" id="logo-3d"></div>
+        <span>Code_Error</span>
+      </a>
+      <div class="navlinks">
+        <a href="#services" class="nav-link-item">Services</a>
+        <a href="#process" class="nav-link-item">Process</a>
+        <a href="#why" class="nav-link-item">Why Us</a>
+        <a href="#contact" class="nav-link-item">Contact</a>
+        <a href="excel_site/index.html" class="nav-link-item">Submissions</a>
+      </div>
+      <a href="#contact" class="nav-cta">Talk to us →</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="wrap">
+      <div class="eyebrow" data-aos="fade-up">STATUS: ACCEPTING NEW PROJECTS</div>
+      
+      <div class="hero-title-container" data-aos="fade-up" data-aos-delay="100">
+        <h1 class="hero-title">
+          <span class="row top">IDEA <span class="eq">=</span></span>
+          <span class="row bottom">REALITY</span>
+        </h1>
+      </div>
+      
+      <p class="hero-sub" data-aos="fade-up" data-aos-delay="200">
+        Code_Error builds immersive websites, high-end presentation decks, and digital projects for students, creators, and small businesses — clean execution, zero bugs.
+      </p>
+      
+      <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
+        <a href="#contact" class="btn-primary">Start a project →</a>
+        <a href="#services" class="btn-ghost">View services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat-card" data-aos="fade-up">
+        <div class="stat-header" style="display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom: 8px;">
+          <div class="stat-num" data-val="50">50+</div>
+          <div class="stat-3d" id="stat-3d-1"></div>
+        </div>
+        <div class="stat-label">PROJECTS DELIVERED</div>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+        <div class="stat-header" style="display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom: 8px;">
+          <div class="stat-num" data-val="100">100%</div>
+          <div class="stat-3d" id="stat-3d-2"></div>
+        </div>
+        <div class="stat-label">ON-TIME DELIVERY</div>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+        <div class="stat-header" style="display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom: 8px;">
+          <div class="stat-num">24hr</div>
+          <div class="stat-3d" id="stat-3d-3"></div>
+        </div>
+        <div class="stat-label">AVG. RESPONSE TIME</div>
+      </div>
+      <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="stat-header" style="display:flex; align-items:center; justify-content:center; gap:12px; margin-bottom: 8px;">
+          <div class="stat-num" data-val="3">3+</div>
+          <div class="stat-3d" id="stat-3d-4"></div>
+        </div>
+        <div class="stat-label">CORE SERVICES</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section" id="services" style="position:relative; overflow:hidden; padding: 120px 0;">
+    <!-- Ambient background color shift glow -->
+    <div class="services-glow-bg"></div>
+    <div class="wrap" style="position:relative; z-index: 2;">
+      <div class="comment" data-aos="fade-right">// WHAT WE BUILD</div>
+      <h2 data-aos="fade-up">One team, four file types you'll actually need.</h2>
+      <p class="sub" data-aos="fade-up" style="margin-bottom: 60px;">From your first landing page to your final game prototype — we handle the build.</p>
+      
+      <div class="services-grid-2x2">
+        <!-- Web Dev Card -->
+        <div class="service-card" data-service-index="0" data-aos="fade-up">
+          <div class="service-header">
+            <span class="service-ext">.html / .web</span>
+          </div>
+          <div class="service-icon-placeholder" id="service-3d-web"></div>
+          <h3>Website Development</h3>
+          <p>Responsive, fast-loading, and interactive websites tailored to your brand.</p>
+          <ul>
+            <li>Portfolio & business sites</li>
+            <li>Landing pages & portfolios</li>
+            <li>Basic e-commerce</li>
+            <li>Custom 3D & interactive UI</li>
+          </ul>
+        </div>
+        
+        <!-- PPT Design Card -->
+        <div class="service-card" data-service-index="1" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-header">
+            <span class="service-ext">.pptx</span>
+          </div>
+          <div class="service-icon-placeholder" id="service-3d-ppt"></div>
+          <h3>PPT & Presentation Design</h3>
+          <p>Slide decks that look custom designed, not defaulted — for pitches, classes, and keynotes.</p>
+          <ul>
+            <li>College & academic PPTs</li>
+            <li>Investor pitch decks</li>
+            <li>Infographic slide maps</li>
+            <li>Branded templates</li>
+          </ul>
+        </div>
+        
+        <!-- Digital Projects Card -->
+        <div class="service-card" data-service-index="2" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-header">
+            <span class="service-ext">.zip</span>
+          </div>
+          <div class="service-icon-placeholder" id="service-3d-zip"></div>
+          <h3>Digital Projects</h3>
+          <p>Miscellaneous developer builds — from mini utilities to creative digital files.</p>
+          <ul>
+            <li>Mini web apps & tools</li>
+            <li>Interactive banners</li>
+            <li>Tech reports & docs</li>
+            <li>Custom requests</li>
+          </ul>
+        </div>
+
+        <!-- Games Card (NEW!) -->
+        <div class="service-card" data-service-index="3" data-aos="fade-up" data-aos-delay="300">
+          <div class="service-header">
+            <span class="service-ext" style="background:#f43f5e; box-shadow:0 0 12px rgba(244,63,94,0.25);">.exe / .game</span>
+          </div>
+          <div class="service-icon-placeholder" id="service-3d-game"></div>
+          <h3>Game Development</h3>
+          <p>Immersive 3D games and interactive experiences built using modern game engines.</p>
+          <ul>
+            <li>2D & 3D Web Games</li>
+            <li>Interactive gameplay loops</li>
+            <li>Custom physics & shaders</li>
+            <li>Prototypes & college builds</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="comment" data-aos="fade-right">// HOW WE WORK</div>
+      <h2 data-aos="fade-up">Every project, tracked step by step.</h2>
+      <p class="sub" data-aos="fade-up">Simple, transparent steps — you always know what stage your project is at.</p>
+      
+      <div class="commits-container">
+        <!-- Active indicator line behind steps -->
+        <div class="commits-timeline-line"></div>
+        <div id="process-timeline-3d" class="process-3d-container"></div>
+        <div class="commits">
+          <div class="commit" data-step="1" data-aos="fade-up">
+            <div class="commit-dot"></div>
+            <div class="commit-hash">STEP 01</div>
+            <h4>Brief & Scope</h4>
+            <p>You tell us what you need — we lock in scope, references, and deadline.</p>
+          </div>
+          <div class="commit" data-step="2" data-aos="fade-up" data-aos-delay="100">
+            <div class="commit-dot"></div>
+            <div class="commit-hash">STEP 02</div>
+            <h4>Design Draft</h4>
+            <p>First version shared for feedback before full build begins.</p>
+          </div>
+          <div class="commit" data-step="3" data-aos="fade-up" data-aos-delay="200">
+            <div class="commit-dot"></div>
+            <div class="commit-hash">STEP 03</div>
+            <h4>Build</h4>
+            <p>We build out the full website, deck, or project with regular check-ins.</p>
+          </div>
+          <div class="commit" data-step="4" data-aos="fade-up" data-aos-delay="300">
+            <div class="commit-dot"></div>
+            <div class="commit-hash">STEP 04</div>
+            <h4>Review & Fixes</h4>
+            <p>You review, we patch any bugs or changes — no extra charge for revisions.</p>
+          </div>
+          <div class="commit" data-step="5" data-aos="fade-up" data-aos-delay="400">
+            <div class="commit-dot"></div>
+            <div class="commit-hash">STEP 05</div>
+            <h4>Delivery</h4>
+            <p>Final files handed over, ready to use — plus post-delivery support.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us Section -->
+  <section class="section" id="why">
+    <div class="wrap">
+      <div class="comment" data-aos="fade-right">// WHY CODE_ERROR</div>
+      <h2 data-aos="fade-up">No jargon. No missed deadlines. No excuses.</h2>
+      
+      <div class="why-grid">
+        <div class="why-card" data-aos="fade-up">
+          <div class="why-icon">01</div>
+          <div>
+            <h4>Fast turnaround</h4>
+            <p>Most PPTs and small sites delivered within days, not weeks.</p>
+          </div>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="why-icon">02</div>
+          <div>
+            <h4>Direct communication</h4>
+            <p>You talk straight to the person building your project — no middlemen.</p>
+          </div>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="why-icon">03</div>
+          <div>
+            <h4>Student-friendly pricing</h4>
+            <p>Fair rates whether you're a student, creator, or small business.</p>
+          </div>
+        </div>
+        <div class="why-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="why-icon">04</div>
+          <div>
+            <h4>Free revisions</h4>
+            <p>Reasonable tweaks after delivery are on us, not billed separately.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="wrap contact-section" data-aos="zoom-y-out">
+      <div class="contact-grid">
+        <div class="contact-text-column">
+          <div class="comment" data-aos="fade-right">// GET IN TOUCH</div>
+          <h2 style="margin-bottom:24px;">Let's fix your next deadline.</h2>
+          <p class="sub" style="margin-bottom:36px;">Send us your requirements and we'll get back to you within 24 hours.</p>
+          <div class="contact-info-row"><span class="k">EMAIL</span> <a href="mailto:themasscoder@gmail.com">themasscoder@gmail.com</a></div>
+          <div class="contact-info-row"><span class="k">PHONE</span> <a href="tel:+919962465340">+91 99624 65340</a></div>
+          <div class="contact-info-row"><span class="k">HOURS</span> <span>Mon–Sat, 10AM – 8PM IST</span></div>
+          <div id="contact-3d-portal"></div>
+        </div>
+        <div class="form-card" data-aos="fade-left">
+          <form id="requestForm" action="https://api.web3forms.com/submit" method="POST">
+            <!-- Web3Forms Config -->
+            <input type="hidden" name="access_key" value="b1026af9-bbb2-40e9-9082-4caadaf442ea">
+            <input type="hidden" name="subject" value="New project request — Code_Error site">
+            <input type="hidden" name="from_name" value="Code_Error Website">
+            
+            <div class="field">
+              <label>Name</label>
+              <input type="text" name="name" required>
+            </div>
+            <div class="field">
+              <label>Email</label>
+              <input type="email" name="email" required>
+            </div>
+            <div class="field">
+              <label>Contact Number</label>
+              <input type="tel" name="phone">
+            </div>
+            <div class="field">
+              <label>Project Type</label>
+              <input type="text" name="project_type">
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label>Currency</label>
+                <input type="text" name="currency" placeholder="e.g. INR">
+              </div>
+              <div class="field">
+                <label>Budget</label>
+                <input type="number" name="budget" min="0">
+              </div>
+            </div>
+            <div class="field">
+              <label>Details</label>
+              <textarea name="details"></textarea>
+            </div>
+            <button class="submit-btn" type="submit">Send request →</button>
+            <div class="form-status" id="formStatus"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <a href="#" class="footer-logo">
+          <div class="logo-mark" style="width:28px;height:28px;font-size:10px;">CE</div>
+          <span>Code_Error</span>
+        </a>
+        <div class="footer-links">
+          <a href="#services">Services</a>
+          <a href="#process">Process</a>
+          <a href="#why">Why Us</a>
+          <a href="mailto:themasscoder@gmail.com">Email</a>
+          <a href="tel:+919962465340">Call</a>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Code_Error. Built without bugs — mostly.</div>
+  <!-- Script Libraries (Three.js, GSAP & ScrollTrigger) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <!-- Main Logic -->
+  <script src="main.js"></script>
+</body>
+</html>

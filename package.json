@@ -1,0 +1,16 @@
+{
+  "name": "code_error_3d",
+  "version": "1.0.0",
+  "description": "Code_Error 3D Interactive Website with Secure Node.js Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "javascript-obfuscator": "^5.5.0"
+  }
+}
